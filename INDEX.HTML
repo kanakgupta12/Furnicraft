@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FurniCraft - Modern Furniture Store</title>
+  <link rel="stylesheet" href="STYLES.CSS">
+</head>
+<body>
+  <header>
+    <h1>FurniCraft</h1>
+    <nav>
+      <a href="INDEX.HTML">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="cart-btn">
+        Cart (<span id="cart-count">0</span>)
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h2>Discover Modern Furniture</h2>
+      <p>Elegant, affordable furnishings for every home.</p>
+    </section>
+    <section class="products" id="products">
+      <!-- Products will be populated here -->
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-cart" class="close">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <div id="cart-total"></div>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+
+  <footer>
+    <p>&copy; 2025 FurniCraft. All rights reserved.</p>
+  </footer>
+  <script src="SCRIPT.JS"></script>
+</body>
+</html>
